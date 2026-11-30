@@ -1,0 +1,561 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-10-19T07:22:01.049749+00:00",
+  "title": "Design System: SHEET 0530",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "tonalRamp": [
+          "#171717",
+          "#262626",
+          "#404040",
+          "#666666",
+          "#8F8F8F",
+          "#A3A3A3",
+          "#D4D4D4",
+          "#F5F5F5"
+        ],
+        "darkCounterpart": "paper-dark"
+      },
+      "paper-dark": {
+        "role": "neutral",
+        "displayName": "Paper (dark theme)",
+        "tonalRamp": [
+          "#171717",
+          "#262626",
+          "#404040",
+          "#666666",
+          "#8F8F8F",
+          "#A3A3A3",
+          "#D4D4D4",
+          "#F5F5F5"
+        ],
+        "lightCounterpart": "paper"
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "tonalRamp": [
+          "#171717",
+          "#262626",
+          "#404040",
+          "#666666",
+          "#8F8F8F",
+          "#A3A3A3",
+          "#D4D4D4",
+          "#F5F5F5"
+        ],
+        "darkCounterpart": "ink-dark"
+      },
+      "ink-dark": {
+        "role": "neutral",
+        "displayName": "Ink (dark theme)",
+        "tonalRamp": [
+          "#171717",
+          "#262626",
+          "#404040",
+          "#666666",
+          "#8F8F8F",
+          "#A3A3A3",
+          "#D4D4D4",
+          "#F5F5F5"
+        ],
+        "lightCounterpart": "ink"
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted Grey",
+        "tonalRamp": [
+          "#171717",
+          "#262626",
+          "#404040",
+          "#666666",
+          "#8F8F8F",
+          "#A3A3A3",
+          "#D4D4D4",
+          "#F5F5F5"
+        ],
+        "darkCounterpart": "muted-dark"
+      },
+      "muted-dark": {
+        "role": "neutral",
+        "displayName": "Muted Grey (dark theme)",
+        "tonalRamp": [
+          "#171717",
+          "#262626",
+          "#404040",
+          "#666666",
+          "#8F8F8F",
+          "#A3A3A3",
+          "#D4D4D4",
+          "#F5F5F5"
+        ],
+        "lightCounterpart": "muted"
+      },
+      "faint": {
+        "role": "neutral",
+        "displayName": "Faint Grey",
+        "tonalRamp": [
+          "#171717",
+          "#262626",
+          "#404040",
+          "#666666",
+          "#8F8F8F",
+          "#A3A3A3",
+          "#D4D4D4",
+          "#F5F5F5"
+        ],
+        "darkCounterpart": "faint-dark"
+      },
+      "faint-dark": {
+        "role": "neutral",
+        "displayName": "Faint Grey (dark theme)",
+        "tonalRamp": [
+          "#171717",
+          "#262626",
+          "#404040",
+          "#666666",
+          "#8F8F8F",
+          "#A3A3A3",
+          "#D4D4D4",
+          "#F5F5F5"
+        ],
+        "lightCounterpart": "faint"
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "tonalRamp": [
+          "#171717",
+          "#262626",
+          "#404040",
+          "#666666",
+          "#8F8F8F",
+          "#A3A3A3",
+          "#D4D4D4",
+          "#F5F5F5"
+        ],
+        "darkCounterpart": "rule-dark"
+      },
+      "rule-dark": {
+        "role": "neutral",
+        "displayName": "Rule (dark theme)",
+        "tonalRamp": [
+          "#171717",
+          "#262626",
+          "#404040",
+          "#666666",
+          "#8F8F8F",
+          "#A3A3A3",
+          "#D4D4D4",
+          "#F5F5F5"
+        ],
+        "lightCounterpart": "rule"
+      },
+      "mark": {
+        "role": "neutral",
+        "displayName": "Mark Grey",
+        "tonalRamp": [
+          "#171717",
+          "#262626",
+          "#404040",
+          "#666666",
+          "#8F8F8F",
+          "#A3A3A3",
+          "#D4D4D4",
+          "#F5F5F5"
+        ],
+        "darkCounterpart": "mark-dark"
+      },
+      "mark-dark": {
+        "role": "neutral",
+        "displayName": "Mark Grey (dark theme)",
+        "tonalRamp": [
+          "#171717",
+          "#262626",
+          "#404040",
+          "#666666",
+          "#8F8F8F",
+          "#A3A3A3",
+          "#D4D4D4",
+          "#F5F5F5"
+        ],
+        "lightCounterpart": "mark"
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Border",
+        "tonalRamp": [
+          "#171717",
+          "#262626",
+          "#404040",
+          "#666666",
+          "#8F8F8F",
+          "#A3A3A3",
+          "#D4D4D4",
+          "#F5F5F5"
+        ],
+        "darkCounterpart": "border-dark"
+      },
+      "border-dark": {
+        "role": "neutral",
+        "displayName": "Border (dark theme)",
+        "tonalRamp": [
+          "#171717",
+          "#262626",
+          "#404040",
+          "#666666",
+          "#8F8F8F",
+          "#A3A3A3",
+          "#D4D4D4",
+          "#F5F5F5"
+        ],
+        "lightCounterpart": "border"
+      },
+      "band": {
+        "role": "neutral",
+        "displayName": "Band",
+        "tonalRamp": [
+          "#171717",
+          "#262626",
+          "#404040",
+          "#666666",
+          "#8F8F8F",
+          "#A3A3A3",
+          "#D4D4D4",
+          "#F5F5F5"
+        ],
+        "darkCounterpart": "band-dark"
+      },
+      "band-dark": {
+        "role": "neutral",
+        "displayName": "Band (dark theme)",
+        "tonalRamp": [
+          "#171717",
+          "#262626",
+          "#404040",
+          "#666666",
+          "#8F8F8F",
+          "#A3A3A3",
+          "#D4D4D4",
+          "#F5F5F5"
+        ],
+        "lightCounterpart": "band"
+      },
+      "link": {
+        "role": "accent",
+        "displayName": "Link Blue",
+        "darkCounterpart": "link-dark"
+      },
+      "link-dark": {
+        "role": "accent",
+        "displayName": "Link Blue (dark theme)"
+      }
+    },
+    "typographyMeta": {
+      "hero": {
+        "displayName": "Hero",
+        "purpose": "The name on the hero sheet and cut out of the veil canvas; --fs-hero."
+      },
+      "marquee": {
+        "displayName": "Marquee",
+        "purpose": "Closing marquee on the contact sheet; --fs-marquee."
+      },
+      "year": {
+        "displayName": "Year",
+        "purpose": "Odometer year in the experience column; Geist Mono; --fs-year."
+      },
+      "display": {
+        "displayName": "Display",
+        "purpose": "Japanese section title tile on each sheet."
+      },
+      "stat": {
+        "displayName": "Stat",
+        "purpose": "Hero metric tiles; counts up from 0 to the printed value as the hero assembles."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "A proper noun given its own tile (BotShade); a column-1 variant for project and entry titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Detail-sheet titles."
+      },
+      "statement": {
+        "displayName": "Statement",
+        "purpose": "One-line claims and contact values."
+      },
+      "subhead": {
+        "displayName": "Subhead",
+        "purpose": "Line under a display title."
+      },
+      "section": {
+        "displayName": "Section",
+        "purpose": "Tile headings and table captions."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Paragraphs and lists; 1.9 leading for Japanese; max 40em."
+      },
+      "body-small": {
+        "displayName": "Body Small",
+        "purpose": "Secondary small text in muted grey."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Key-value keys, table heads, stat labels; never above a heading."
+      },
+      "data": {
+        "displayName": "Data",
+        "purpose": "Geist Mono for paths, dates, periods, versions, URLs, chips."
+      },
+      "chinese": {
+        "displayName": "Chinese",
+        "purpose": "Noto Sans SC on :lang(zh-Hans) only."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "CSS arrivals: underline draws, contact-row wipes, page-transition entry, theme circle."
+      },
+      {
+        "name": "gsap-ease-out",
+        "value": "expo.out",
+        "purpose": "GSAP arrivals: heading and list reveals, hero assembly, rolling counters, works panels."
+      },
+      {
+        "name": "ease-doc",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Theme colour cross-fade, experience dimming and node changes."
+      },
+      {
+        "name": "dur-hover",
+        "value": "120ms",
+        "purpose": "Hover colour changes, linear."
+      },
+      {
+        "name": "dur-theme",
+        "value": "180ms",
+        "purpose": "Background and colour change on theme switch."
+      },
+      {
+        "name": "dur-doc",
+        "value": "480ms",
+        "purpose": "Experience node and state changes."
+      },
+      {
+        "name": "page-transition",
+        "value": "260ms out / 640ms in",
+        "purpose": "Cross-document view transition between / and /about; the masthead stays put."
+      },
+      {
+        "name": "theme-reveal",
+        "value": "700ms",
+        "purpose": "clip-path circle grown from the theme toggle via startViewTransition."
+      },
+      {
+        "name": "smooth-scroll",
+        "value": "Lenis lerp 0.11",
+        "purpose": "Driven by gsap.ticker; the only rAF loop."
+      },
+      {
+        "name": "motion-off",
+        "value": "data-motion=\"off\" or prefers-reduced-motion",
+        "purpose": "No Lenis, pins, scrubs or veil; transitions and keyframes to 0.001ms; view transitions disabled; data-motion=\"on\" overrides the system preference; switchable at runtime."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "mobile",
+        "value": "767px"
+      },
+      {
+        "name": "bento-2col",
+        "value": "1023px"
+      },
+      {
+        "name": "pin-min-height",
+        "value": "640px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Sheet with Bento",
+      "kind": "custom",
+      "refersTo": "tile",
+      "description": "Full-bleed 1px frame, crumb outside it, Bento of tiles on 1px rule gutters with + corner marks.",
+      "html": "<section class=\"ds-sheet\"><p class=\"ds-crumb\">~/tettu0530/sheet0530/about.md</p><div class=\"ds-bento\"><div class=\"ds-tile ds-w2\"><h2 class=\"ds-display\" lang=\"ja\">自己紹介</h2></div><div class=\"ds-tile\"><p class=\"ds-stat\">5+</p><p class=\"ds-label\" lang=\"ja\">年</p></div><div class=\"ds-tile\"><p class=\"ds-stat\">10+</p><p class=\"ds-label\" lang=\"ja\">技術</p></div></div></section>",
+      "css": ".ds-sheet{position:relative;padding:48px;background:var(--pm-bg,#fff);color:var(--pm-fg,#171717);font-family:var(--font-sans),Geist,sans-serif}.ds-sheet::before{content:'';position:absolute;inset-inline:0;inset-block:48px;border-block:1px solid var(--pm-line,#eaeaea);pointer-events:none}.ds-sheet::after{content:'';position:absolute;inset-block:0;inset-inline:48px;border-inline:1px solid var(--pm-line,#eaeaea);pointer-events:none}.ds-crumb{position:absolute;left:48px;top:16px;margin:0;font-family:var(--font-mono),'Geist Mono',monospace;font-size:11px;color:var(--pm-faint,#737373)}.ds-bento{position:relative;z-index:1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:minmax(144px,auto);gap:1px;background:var(--pm-line,#eaeaea)}.ds-tile{position:relative;display:flex;flex-direction:column;padding:24px;background:var(--pm-bg,#fff)}.ds-w2{grid-column:span 2}.ds-tile::before,.ds-tile::after{content:'';position:absolute;z-index:2;background:var(--pm-mark,#a3a3a3)}.ds-tile::before{top:-.5px;left:-9px;width:18px;height:1px}.ds-tile::after{left:-.5px;top:-9px;width:1px;height:18px}.ds-display{margin:0;font-size:48px;line-height:1.05;letter-spacing:-.04em;font-weight:700}.ds-stat{margin:0;font-size:44px;line-height:1.05;letter-spacing:-.01em;font-weight:700;font-variant-numeric:tabular-nums}.ds-label{margin:auto 0 0;font-size:12px;line-height:1.5;color:var(--pm-muted,#666)}"
+    },
+    {
+      "name": "Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Outline chip for versions and tags; the only rounded element.",
+      "html": "<span class=\"ds-chip\">v2.5.5</span>",
+      "css": ".ds-chip{display:inline-flex;align-items:center;min-height:22px;padding:2px 7px;border:1px solid var(--pm-border,#d4d4d4);border-radius:3px;font-family:var(--font-mono),'Geist Mono',monospace;font-size:11px;line-height:1.4;color:var(--pm-fg,#171717)}"
+    },
+    {
+      "name": "Chip Solid",
+      "kind": "chip",
+      "refersTo": "chip-solid",
+      "description": "Ink-filled status chip.",
+      "html": "<span class=\"ds-chip-solid\">Contributor</span>",
+      "css": ".ds-chip-solid{display:inline-flex;align-items:center;min-height:22px;padding:2px 7px;border:1px solid var(--pm-fg,#171717);border-radius:3px;background:var(--pm-fg,#171717);color:var(--pm-bg,#fff);font-family:var(--font-mono),'Geist Mono',monospace;font-size:11px;line-height:1.4}"
+    },
+    {
+      "name": "Masthead",
+      "kind": "nav",
+      "refersTo": "masthead",
+      "description": "Fixed 44px bar: mono handle, two sheet links, theme and motion toggles.",
+      "html": "<header class=\"ds-mh\"><a class=\"ds-mh-name\" href=\"#\">tettu0530</a><nav class=\"ds-mh-nav\"><a class=\"ds-mh-link\" aria-current=\"page\" href=\"#\">トップ</a><a class=\"ds-mh-link\" href=\"#\">詳しい自己紹介</a></nav><button class=\"ds-ctl\" type=\"button\">ライト</button><button class=\"ds-ctl\" type=\"button\"><span class=\"ds-ctl-key\">動き</span> オン</button></header>",
+      "css": ".ds-mh{display:flex;align-items:center;gap:24px;height:44px;padding-inline:48px;background:var(--pm-bg,#fff);border-bottom:1px solid var(--pm-line,#eaeaea);font-family:var(--font-sans),Geist,sans-serif}.ds-mh-name{font-family:var(--font-mono),'Geist Mono',monospace;font-size:14px;color:var(--pm-fg,#171717);text-decoration:none}.ds-mh-nav{display:flex;gap:24px;flex:1}.ds-mh-link{font-size:13px;color:var(--pm-muted,#666);text-decoration:none}.ds-mh-link:hover{color:var(--pm-fg,#171717)}.ds-mh-link[aria-current=page]{color:var(--pm-fg,#171717);font-weight:700}.ds-ctl{display:inline-flex;align-items:center;gap:.5em;min-height:28px;padding-inline:10px;border:1px solid var(--pm-border,#d4d4d4);border-radius:6px;background:transparent;font:inherit;font-size:12px;color:var(--pm-fg,#171717);cursor:pointer;transition:background-color 120ms linear}.ds-ctl:hover{background:var(--pm-band,#f5f5f5)}.ds-ctl:focus-visible{outline:1px solid var(--pm-fg,#171717);outline-offset:3px}.ds-ctl-key{color:var(--pm-muted,#666)}"
+    },
+    {
+      "name": "Key-Value Ledger",
+      "kind": "custom",
+      "refersTo": "kv-row",
+      "description": "Muted key, value, 37px rows over 1px rules.",
+      "html": "<dl class=\"ds-kv\"><dt>所属</dt><dd>Co-Founder / CTO at VorEdge</dd><dt>期間</dt><dd class=\"ds-mono\">2026 – 現在</dd><dt>ソース</dt><dd><a href=\"#\">github.com/Tettu0530</a></dd></dl>",
+      "css": ".ds-kv{display:grid;grid-template-columns:max-content minmax(0,1fr);column-gap:24px;margin:0;font-family:var(--font-sans),Geist,sans-serif}.ds-kv dt,.ds-kv dd{display:flex;align-items:center;min-height:37px;margin:0;padding-block:6px;border-bottom:1px solid var(--pm-line,#eaeaea)}.ds-kv dt{font-size:12px;color:var(--pm-muted,#666)}.ds-kv dd{font-size:16px;color:var(--pm-fg,#171717)}.ds-mono{font-family:var(--font-mono),'Geist Mono',monospace;font-variant-numeric:tabular-nums slashed-zero}.ds-kv a{color:inherit;text-decoration:underline;text-decoration-color:var(--pm-border,#d4d4d4);text-underline-offset:.28em}.ds-kv a:hover{text-decoration-color:currentColor}.ds-kv a:focus-visible{outline:1px solid var(--pm-fg,#171717);outline-offset:3px}"
+    },
+    {
+      "name": "Data Table",
+      "kind": "custom",
+      "refersTo": "kv-row",
+      "description": "Ruled table; absent values print an em dash in faint grey.",
+      "html": "<table class=\"ds-data\"><thead><tr><th>名前</th><th>採用</th></tr></thead><tbody><tr><th>Python</th><td class=\"ds-m\">2021</td></tr><tr><th>Remotion</th><td class=\"ds-m ds-absent\">—</td></tr></tbody></table>",
+      "css": ".ds-data{width:100%;border-collapse:collapse;font-family:var(--font-sans),Geist,sans-serif;font-size:14px;line-height:1.6;color:var(--pm-fg,#171717)}.ds-data th,.ds-data td{padding:8px 12px 8px 0;border-bottom:1px solid var(--pm-line,#eaeaea);text-align:start}.ds-data thead th{font-size:12px;font-weight:400;color:var(--pm-muted,#666)}.ds-data tbody th{font-weight:700}.ds-m{font-family:var(--font-mono),'Geist Mono',monospace;font-variant-numeric:tabular-nums}.ds-absent{color:var(--pm-faint,#737373)}"
+    },
+    {
+      "name": "Contact Row",
+      "kind": "button",
+      "refersTo": "contact-row-hover",
+      "description": "Full-bleed link row: label left, mono value right; hover wipes a band fill in from the left and moves the value 10px.",
+      "html": "<a class=\"ds-ct\" href=\"#\"><span class=\"ds-ct-k\">GitHub</span><span class=\"ds-ct-v\">@tettu0530</span></a>",
+      "css": ".ds-ct{position:relative;isolation:isolate;display:flex;align-items:baseline;justify-content:space-between;gap:24px;padding:24px;border-top:1px solid var(--pm-line,#eaeaea);color:var(--pm-fg,#171717);text-decoration:none;font-family:var(--font-sans),Geist,sans-serif}.ds-ct::before{content:'';position:absolute;inset:0;z-index:-1;background:var(--pm-band,#f5f5f5);transform:scaleX(0);transform-origin:100% 50%;transition:transform 420ms cubic-bezier(0.16,1,0.3,1)}.ds-ct:hover::before,.ds-ct:focus-visible::before{transform:scaleX(1);transform-origin:0 50%}.ds-ct:focus-visible{outline:1px solid var(--pm-fg,#171717);outline-offset:3px}.ds-ct-k{font-size:12px;color:var(--pm-muted,#666)}.ds-ct-v{font-family:var(--font-mono),'Geist Mono',monospace;font-size:24px;letter-spacing:-.01em;transition:transform 420ms cubic-bezier(0.16,1,0.3,1)}.ds-ct:hover .ds-ct-v{transform:translateX(-10px)}"
+    },
+    {
+      "name": "Time Bars",
+      "kind": "custom",
+      "refersTo": "time-bar",
+      "description": "HTML year chart: name column, lane and note on one grid, mono year ticks with 現在 at the right edge, 8px mark-grey bars (ink when strong) starting with a small ink +; optional 1px ink playhead.",
+      "html": "<div class=\"ds-tb\"><div class=\"ds-tb-row\"><span class=\"ds-tb-n\">Python</span><span class=\"ds-tb-l\"><span class=\"ds-tb-b\" style=\"--s:0;--e:1\"></span></span><span class=\"ds-tb-y\">2021</span></div><div class=\"ds-tb-row\"><span class=\"ds-tb-n\">Rust</span><span class=\"ds-tb-l\"><span class=\"ds-tb-b\" style=\"--s:.69;--e:1\"></span></span><span class=\"ds-tb-y\">2025</span></div></div>",
+      "css": ".ds-tb{font-family:var(--font-sans),Geist,sans-serif}.ds-tb-row{display:grid;grid-template-columns:9.5rem minmax(0,1fr) 4.5rem;column-gap:14px;align-items:center;height:24px}.ds-tb-n{font-size:13px;color:var(--pm-fg,#171717)}.ds-tb-l{position:relative;display:block;height:100%}.ds-tb-b{position:absolute;top:50%;left:calc(var(--s)*100%);width:calc((var(--e) - var(--s))*100%);height:8px;margin-top:-4px;background:var(--pm-mark,#a3a3a3)}.ds-tb-y{font-family:var(--font-mono),'Geist Mono',monospace;font-size:11px;color:var(--pm-muted,#666);text-align:end}"
+    },
+    {
+      "name": "Constellation Star",
+      "kind": "custom",
+      "refersTo": "constellation-node",
+      "description": "SVG node of the BotShade diagram: 56px tall, 1px ink outline on paper, mark-grey + at top-left, Geist Mono label; edges are 1px ink with open chevron tips.",
+      "html": "<svg class=\"ds-topo\" viewBox=\"0 0 260 80\" aria-hidden=\"true\"><rect x=\"20\" y=\"12\" width=\"160\" height=\"56\" fill=\"var(--pm-bg,#fff)\" stroke=\"var(--pm-fg,#171717)\"/><path d=\"M13 12H27M20 5V19\" stroke=\"var(--pm-mark,#a3a3a3)\" fill=\"none\"/><text x=\"100\" y=\"45\" text-anchor=\"middle\">Rust</text><path d=\"M180 40H240M232 35.5L240 40L232 44.5\" stroke=\"var(--pm-fg,#171717)\" fill=\"none\"/></svg>",
+      "css": ".ds-topo{width:260px;height:80px;display:block}.ds-topo text{font-family:var(--font-mono),'Geist Mono',monospace;font-size:15px;fill:var(--pm-fg,#171717)}"
+    },
+    {
+      "name": "Hero Veil",
+      "kind": "custom",
+      "refersTo": "hero-veil",
+      "description": "Full-viewport ink layer with the name cut out so the sheet shows through; scroll zooms into one stroke until the sheet is revealed. Shown here statically.",
+      "html": "<div class=\"ds-veil\"><span class=\"ds-veil-w\">tettu0530</span><span class=\"ds-veil-m\">Full-Stack Developer</span></div>",
+      "css": ".ds-veil{position:relative;display:grid;place-items:center;height:220px;background:var(--pm-fg,#171717);font-family:var(--font-sans),Geist,sans-serif}.ds-veil-w{font-size:72px;font-weight:700;letter-spacing:-.04em;color:var(--pm-bg,#fff)}.ds-veil-m{position:absolute;left:24px;bottom:16px;font-size:13px;font-weight:700;color:var(--pm-bg,#fff)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The PreMerd Sheet",
+    "overview": "**Creative North Star: \"The PreMerd Sheet\"**\n\nEvery section is one sheet of the owner's PreMerd system, a slide system translated here into a scrolling page. A sheet is an edge-to-edge 1px frame, a path crumb set outside that frame, and a Bento grid of tiles inside it, each tile marked with a \"+\" at its top-left corner. One tile carries one message. Hierarchy comes from size and weight alone: white, black and grey, Geist at 400 and 700, and figures drawn at runtime from the same data the tables print. Motion is the second voice: the sheets assemble, scrub and recede as you scroll, and the opening is the name itself used as a window into the first sheet.\n\nThe density is that of a technical sheet, not a landing page. Tiles sit on a 1px gutter of rule colour so the grid itself draws every divider. Nothing floats or glows, and only the 3px chip and the 6px masthead toggle round. Pinned scenes hold a sheet still while scroll advances its figure; between them, each sheet recedes as the next one slides over it, like slides being stacked. The site has exactly two sheets, `/` (1 / 2) and `/about` (2 / 2).\n\nHeadings and labels are Japanese; proper nouns, tool names, versions, URLs and dates stay in their original language. There are no section numbers (§) and no section index rail.",
+    "keyCharacteristics": [
+      "Edge-to-edge 1px frame per sheet with the path crumb (`~/tettu0530/sheet0530/<file>.md`) outside it, top-left.",
+      "Bento grid of 5 columns (4 on detail sheets), 1px rule gutters, an 18px \"+\" at every tile's top-left corner.",
+      "White, black and grey only, mirrored in neutral greys for dark.",
+      "Geist for Latin, Hiragino Sans / Noto Sans JP for Japanese, Geist Mono only for paths, dates, versions and data.",
+      "Figures are HTML bars, an SVG diagram and one WebGPU dot sphere, all drawn from `src/data/portfolio.ts`; no icons, and one image: the owner's VRChat avatar.",
+      "GSAP and Lenis motion with a static, complete default under every animation."
+    ],
+    "rules": [
+      {
+        "name": "The Three-State Theme Rule",
+        "body": "The full light palette lives on bare `:root`. Dark overrides are declared twice with identical values: under `@media (prefers-color-scheme: dark) :root:not([data-theme=\"light\"])` and under `:root[data-theme=\"dark\"]`. A blocking script in the layout resolves `data-theme` and `data-motion` before first paint. Any new token must be added in all three places.",
+        "section": "colors"
+      },
+      {
+        "name": "The No-Hue Rule",
+        "body": "Nothing on either sheet carries colour. State is shown by weight, ink versus muted, a band fill, or an underline.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Weights Rule",
+        "body": "Only 400 and 700 are used. Headings are 700, everything else 400.",
+        "section": "typography"
+      },
+      {
+        "name": "The Mono-Is-Data Rule",
+        "body": "Geist Mono is reserved for paths, dates, periods, versions, handles, URLs and table values. Prose and headings never set in mono.",
+        "section": "typography"
+      },
+      {
+        "name": "The Original-Language Rule",
+        "body": "Headings and labels are Japanese; proper nouns, tool names and data keep their original spelling. Periods print through `periodLabel()` as `2025 – 現在` (en dash, 現在 for PRESENT).",
+        "section": "typography"
+      },
+      {
+        "name": "The Gutter-Is-The-Rule Rule",
+        "body": "Dividers between tiles are never borders on tiles; they are the 1px grid gap showing the rule colour beneath.",
+        "section": "layout"
+      },
+      {
+        "name": "The Flat Sheet Rule",
+        "body": "If something needs to stand out, make it bigger, bolder, ink instead of muted, or give it its own tile. Never lift it.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Honesty Rule",
+        "body": "Every numeral rendered traces to an authored field in `src/data/portfolio.ts`. Absent data prints an em dash with a visible key; nothing is invented. A number may count up only toward the value the markup already prints, and returns to it when motion is off.",
+        "section": "components"
+      },
+      {
+        "name": "The One Loop Rule",
+        "body": "One entry module and one loop: `gsap.ticker` drives Lenis, every tween and the dot sphere. Motion modules register through `defineMotion()`; nothing calls `requestAnimationFrame` on its own.",
+        "section": "components"
+      },
+      {
+        "name": "The Static Default Rule",
+        "body": "Every animated element is complete and correct in plain markup. JS sets the starting state, and switching motion off reverts it to the markup.",
+        "section": "components"
+      },
+      {
+        "name": "The Motion Switch Rule",
+        "body": "`prefers-reduced-motion` and the manual 動き control both turn motion off: no Lenis, pins, scrubs or veil, transitions and keyframes reduced to near zero, view transitions disabled. An explicit `data-motion=\"on\"` overrides the system preference, and the switch takes effect at runtime without a reload.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "**Do** start every section as a sheet: full-bleed 1px frame, path crumb outside it top-left, Bento inside.",
+      "**Do** give each tile one message and mark it with the 18px \"+\" corner.",
+      "**Do** separate tiles with the 1px rule-coloured grid gap, not tile borders.",
+      "**Do** keep to white, black and grey, and declare every new colour in light, the dark media guard and `[data-theme=\"dark\"]`.",
+      "**Do** set headings at 700 and everything else at 400, Japanese headings with proper nouns and data in their original language.",
+      "**Do** use Geist Mono only for paths, dates, periods, versions, handles, URLs and table values.",
+      "**Do** print periods through `periodLabel()` as `2025 – 現在`.",
+      "**Do** print an em dash with a visible key wherever authored data is absent.",
+      "**Do** give every figure a real text alternative in normal DOM beside it.",
+      "**Do** build each animation from the static markup state and register it with `defineMotion()` so the 動き switch can revert it.",
+      "**Do** tie each section's motion to what the section shows; keep the shared reveals for headings and lists."
+    ],
+    "donts": [
+      "**Don't** add border-radius anywhere except the 3px chip and the 6px masthead toggle.",
+      "**Don't** use shadows, gradients, glass, blur or any hue.",
+      "**Don't** add § section numbers, a section index rail, or a small label above a heading.",
+      "**Don't** add icons, or images beyond the VRChat avatar; figures are drawn from data in HTML, SVG or the dot sphere.",
+      "**Don't** invent a numeral, score or metric, or count a number toward anything but its printed value.",
+      "**Don't** start a second rAF loop or clock; use `gsap.ticker`.",
+      "**Don't** hide content in markup and rely on JS to show it, or leave an animation without a motion-off state.",
+      "**Don't** split Japanese or Chinese text into per-character inline-blocks; use the block reveal or inline spans."
+    ]
+  }
+}

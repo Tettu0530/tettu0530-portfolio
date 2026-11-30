@@ -1,0 +1,35 @@
+:root { --void: #010207; --fg: #e7ecf3; --muted: #8e98ab; --accent: #ffb547; --track: rgba(231, 236, 243, 0.22); --font-body: "Inter Variable", "Noto Sans JP Variable", "Noto Sans SC Variable", sans-serif; --font-data: ui-monospace, "SFMono-Regular", Menlo, monospace; }
+body:has(.cr) { margin: 0; background: var(--void); color: var(--fg); font: 15px/1.85 var(--font-body); -webkit-font-smoothing: antialiased; }
+.cr { width: min(760px, 100% - 32px); margin: 0 auto; padding: 64px 0 96px; }
+.cr a { color: var(--accent); text-underline-offset: 3px; overflow-wrap: anywhere; }
+.cr-head { padding-left: 20px; border-left: 2px solid var(--accent); }
+.cr-head h1 { margin: 0; display: grid; gap: 4px; font-size: 34px; line-height: 1.2; letter-spacing: 0.04em; }
+.cr-handle { font: 700 40px/1.05 var(--font-data); font-stretch: 112.5%; letter-spacing: -0.01em; }
+.cr-lead { margin: 14px 0 0; color: var(--muted); font-size: 14px; }
+.cr-sec { margin-top: 56px; }
+.cr-sec h2 { margin: 0 0 16px; font-size: 20px; line-height: 1.4; }
+.cr-kv { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 6px 24px; margin: 0; }
+.cr-kv dt { color: var(--muted); font-size: 13.5px; }
+.cr-kv dd { margin: 0; }
+.cr-mono { font-family: var(--font-data); font-stretch: 87.5%; font-size: 13px; font-variant-numeric: tabular-nums; }
+.cr-item { padding: 14px 0 14px 18px; border-left: 1px solid var(--track); }
+.cr-item + .cr-item { margin-top: 4px; }
+.cr-item h3 { margin: 2px 0 6px; font-size: 17px; line-height: 1.5; }
+.cr-item h3.cr-mono { font-size: 18px; font-weight: 700; font-stretch: 100%; }
+.cr-item p { margin: 0; }
+.cr-meta { color: var(--muted); font-size: 12px; }
+.cr-item .cr-meta + p, .cr-item p + .cr-meta { margin-top: 6px; }
+.cr-note { margin: 12px 0 0; color: var(--muted); font-size: 13px; }
+.cr-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+@media (max-width: 560px) {
+  .cr { padding-top: 40px; }
+  .cr-kv { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .cr-kv dd + dt { margin-top: 10px; }
+}
+@media print {
+  :root { --void: #fff; --fg: #000; --muted: #444; --accent: #000; --track: #bbb; }
+  body { font-size: 11pt; }
+  .cr { width: auto; padding: 0; }
+  .cr-sec { margin-top: 28px; break-inside: avoid-page; }
+  .cr-item { break-inside: avoid; }
+}

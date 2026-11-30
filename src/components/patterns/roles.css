@@ -1,0 +1,209 @@
+.diagram * { transform-box: fill-box; transform-origin: center; }
+.diagram.is-paused * { animation-play-state: paused !important; }
+
+@keyframes fe-nav-pill {
+	0%, 44%, 88%, 100% { transform: translateY(0); }
+	54%, 80% { transform: translateY(29px); }
+}
+@keyframes fe-seg-thumb {
+	0%, 28%, 84%, 100% { transform: translateX(0); }
+	38%, 76% { transform: translateX(49px); }
+}
+@keyframes fe-track {
+	0%, 16%, 84%, 100% { fill-opacity: 0.2; }
+	22%, 78% { fill-opacity: 0.94; }
+}
+@keyframes fe-knob {
+	0%, 16%, 84%, 100% { transform: translateX(0); }
+	22%, 78% { transform: translateX(15px); }
+}
+@keyframes fe-toast {
+	0%, 18%, 84%, 100% { transform: translateY(0) scale(1); }
+	25%, 36% { transform: translateY(-5px) scale(1.035); }
+	48%, 78% { transform: translateY(-2px) scale(1); }
+}
+@keyframes fe-toast-bar {
+	0%, 18%, 84%, 100% { transform: scaleX(0.52); }
+	28%, 78% { transform: scaleX(1); }
+}
+@keyframes fe-hero-lift {
+	0%, 62%, 86%, 100% { transform: translateY(0); }
+	70%, 78% { transform: translateY(-3.5px); }
+}
+@keyframes fe-bar {
+	0%, 100% { transform: scaleY(0.72); }
+	50% { transform: scaleY(1); }
+}
+@keyframes fe-meter {
+	0%, 20%, 84%, 100% { transform: scaleX(0.64); }
+	32%, 76% { transform: scaleX(1); }
+}
+@keyframes fe-sheen {
+	0%, 58% { transform: translateX(-34px); opacity: 0; }
+	66% { opacity: 1; }
+	82%, 100% { transform: translateX(66px); opacity: 0; }
+}
+@keyframes fe-cursor {
+	0%, 100% { transform: translate(94px, 66px); }
+	12%, 22% { transform: translate(0px, 0px); }
+	30%, 38% { transform: translate(-2px, -28px); }
+	46%, 56% { transform: translate(-135px, 0px); }
+	66%, 76% { transform: translate(96px, -16px); }
+}
+@keyframes fe-ripple-a {
+	0%, 17% { opacity: 0; transform: scale(0.35); }
+	20% { opacity: 0.78; transform: scale(0.5); }
+	34%, 100% { opacity: 0; transform: scale(2.15); }
+}
+@keyframes fe-ripple-b {
+	0%, 49% { opacity: 0; transform: scale(0.35); }
+	52% { opacity: 0.78; transform: scale(0.5); }
+	66%, 100% { opacity: 0; transform: scale(2.15); }
+}
+.fe-nav-pill { animation: fe-nav-pill 9s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+.fe-seg-thumb { animation: fe-seg-thumb 9s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+.fe-track { animation: fe-track 9s ease-in-out infinite; }
+.fe-knob { animation: fe-knob 9s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+.fe-toast { animation: fe-toast 9s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+.fe-toast-bar { transform-origin: 0 50%; animation: fe-toast-bar 9s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+.fe-hero-card { animation: fe-hero-lift 9s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+.fe-bar { transform-origin: 50% 100%; animation: fe-bar 3.4s ease-in-out infinite; }
+.fe-meter { transform-origin: 0 50%; animation: fe-meter 9s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+.fe-sheen { animation: fe-sheen 9s ease-in-out infinite; opacity: 0; }
+.fe-cursor { animation: fe-cursor 9s cubic-bezier(0.42, 0, 0.2, 1) infinite; }
+.fe-ripple-a { animation: fe-ripple-a 9s ease-out infinite; opacity: 0; }
+.fe-ripple-b { animation: fe-ripple-b 9s ease-out infinite; opacity: 0; }
+
+@keyframes be-wire {
+	to { stroke-dashoffset: -22; }
+}
+@keyframes be-led {
+	0%, 100% { opacity: 0.3; }
+	45%, 60% { opacity: 1; }
+}
+@keyframes be-ring {
+	0% { opacity: 0.56; transform: scale(0.95); }
+	78%, 100% { opacity: 0; transform: scale(1.58); }
+}
+@keyframes be-db-ring {
+	0% { opacity: 0.5; transform: scale(0.95); }
+	80%, 100% { opacity: 0; transform: scale(1.62); }
+}
+@keyframes be-hub {
+	0%, 100% { transform: scale(1); }
+	50% { transform: scale(1.025); }
+}
+@keyframes be-spin {
+	to { transform: rotate(360deg); }
+}
+@keyframes be-scan {
+	0%, 100% { transform: translateY(0); opacity: 0.2; }
+	50% { transform: translateY(42px); opacity: 0.92; }
+}
+@keyframes be-exec {
+	0%, 16%, 100% { transform: scaleX(0.24); opacity: 0.45; }
+	42%, 58% { transform: scaleX(0.96); opacity: 0.96; }
+	78% { transform: scaleX(0.38); opacity: 0.58; }
+}
+.be-wire { animation: be-wire 1.5s linear infinite; }
+.be-led { animation: be-led 1.8s ease-in-out infinite; }
+.be-ring { animation: be-ring 2.85s ease-out infinite; }
+.be-db-ring { animation: be-db-ring 2.85s ease-out 1.2s infinite; }
+.be-hub { animation: be-hub 2.85s ease-in-out infinite; }
+.be-spin { animation: be-spin 22s linear infinite; }
+.be-scan { animation: be-scan 2.85s ease-in-out infinite; }
+.be-exec { transform-origin: 0 50%; animation: be-exec 2.85s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+
+@keyframes ds-swatch {
+	0%, 24%, 100% { transform: scale(1); }
+	9%, 16% { transform: scale(1.18); }
+}
+@keyframes ds-guide {
+	to { stroke-dashoffset: -18; }
+}
+@keyframes ds-thumb {
+	0%, 100% { transform: translateX(0); }
+	25% { transform: translateX(35px); }
+	50% { transform: translateX(70px); }
+	75% { transform: translateX(105px); }
+}
+.ds-swatch { animation: ds-swatch 8s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+.ds-guide { animation: ds-guide 2.8s linear infinite; }
+.ds-thumb { animation: ds-thumb 8s cubic-bezier(0.45, 0, 0.2, 1) infinite; }
+
+@keyframes in-wire {
+	to { stroke-dashoffset: -22; }
+}
+@keyframes in-scale {
+	0%, 12%, 90%, 100% { opacity: 0.22; transform: scale(0.88); }
+	24%, 74% { opacity: 1; transform: scale(1); }
+}
+@keyframes in-scale-wire {
+	0%, 12%, 90%, 100% { stroke-opacity: 0.16; }
+	24%, 74% { stroke-opacity: 0.72; }
+}
+@keyframes in-load {
+	0%, 100% { transform: scaleX(0.32); }
+	50% { transform: scaleX(0.96); }
+}
+@keyframes in-spark {
+	0%, 100% { transform: scaleY(0.58); }
+	50% { transform: scaleY(1); }
+}
+@keyframes in-led {
+	0%, 100% { opacity: 0.45; }
+	50% { opacity: 1; }
+}
+@keyframes in-heal {
+	0%, 46%, 84%, 100% { stroke: #30d158; fill: #ffffff; }
+	52%, 68% { stroke: #ff453a; fill: #fff1f0; }
+	72%, 79% { stroke: #ff9f0a; fill: #fff8eb; }
+}
+@keyframes in-heal-dot {
+	0%, 46%, 84%, 100% { fill: #30d158; }
+	52%, 68% { fill: #ff453a; }
+	72%, 79% { fill: #ff9f0a; }
+}
+@keyframes in-heal-spark {
+	0%, 46%, 84%, 100% { fill: #30d158; transform: scaleY(0.75); }
+	52%, 68% { fill: #ff453a; transform: scaleY(1.1); }
+	72%, 79% { fill: #ff9f0a; transform: scaleY(0.45); }
+}
+@keyframes in-heal-bar {
+	0%, 46% { transform: scaleX(0.65); fill: #30d158; }
+	52%, 68% { transform: scaleX(0.98); fill: #ff453a; }
+	74% { transform: scaleX(0.2); fill: #ff9f0a; }
+	86%, 100% { transform: scaleX(0.65); fill: #30d158; }
+}
+@keyframes in-heal-ring {
+	0%, 50% { opacity: 0; transform: scale(0.65); stroke: #ff453a; }
+	56% { opacity: 0.76; transform: scale(0.88); stroke: #ff453a; }
+	68% { opacity: 0; transform: scale(1.48); stroke: #ff453a; }
+	78% { opacity: 0; transform: scale(0.65); stroke: #30d158; }
+	83% { opacity: 0.8; transform: scale(0.9); stroke: #30d158; }
+	98%, 100% { opacity: 0; transform: scale(1.52); stroke: #30d158; }
+}
+@keyframes in-recon-arc {
+	0%, 66%, 86%, 100% { opacity: 0; stroke-dashoffset: 24; }
+	72%, 80% { opacity: 0.88; stroke-dashoffset: 0; }
+}
+@keyframes in-spin {
+	to { transform: rotate(360deg); }
+}
+.in-wire { animation: in-wire 1.7s linear infinite; }
+.in-scale { animation: in-scale 9s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+.in-scale-wire { animation: in-scale-wire 9s ease-in-out infinite; }
+.in-load { transform-origin: 0 50%; animation: in-load 3.4s ease-in-out infinite; }
+.in-spark { transform-origin: 50% 100%; animation: in-spark 2.6s ease-in-out infinite; }
+.in-led { animation: in-led 2.2s ease-in-out infinite; }
+.in-heal { animation: in-heal 9s ease-in-out infinite; }
+.in-heal-dot { animation: in-heal-dot 9s ease-in-out infinite; }
+.in-heal-spark { transform-origin: 50% 100%; animation: in-heal-spark 9s ease-in-out infinite; }
+.in-heal-bar { transform-origin: 0 50%; animation: in-heal-bar 9s ease-in-out infinite; }
+.in-heal-ring { animation: in-heal-ring 9s ease-out infinite; opacity: 0; }
+.in-recon-arc { animation: in-recon-arc 9s ease-in-out infinite; opacity: 0; }
+.in-spin { animation: in-spin 14s linear infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+	.diagram * { animation: none !important; }
+}

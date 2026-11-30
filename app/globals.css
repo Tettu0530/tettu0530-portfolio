@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@import "../src/styles/fonts.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter Variable", "Noto Sans JP Variable", "Noto Sans SC Variable", ui-sans-serif, system-ui, sans-serif;
+}
+
+html { background: #f5f5f7; }
+html:lang(zh-CN) {
+  --font-sans: "Inter Variable", "Noto Sans SC Variable", "Noto Sans JP Variable", ui-sans-serif, system-ui, sans-serif;
+}
+body {
+  color: #1d1d1f;
+  font-family: var(--font-sans);
+  font-optical-sizing: auto;
+  -webkit-font-smoothing: antialiased;
+}
